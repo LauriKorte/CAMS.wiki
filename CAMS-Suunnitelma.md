@@ -2,6 +2,7 @@ Tämä sivu pitää sisällään suunnitelman koskien harjoitustyötä Windows-o
 
 Windows-ohjelmoinnin harjoitustyö (C#)
 --------------------------------------
+Alhaalla on näytetty kuvin arkkitehtuuri ja alustava mockup pelistä.
 
 ![Arkkitehtuuri diagrammi](http://student.labranet.jamk.fi/~H8805/windowsohmelo/arch.png)
 
