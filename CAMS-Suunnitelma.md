@@ -10,7 +10,7 @@ Windows-ohjelmoinnin harjoitustyö (C#)
   - Peli sijoittuu Yhdysvaltain maaperälle Texasin erämaahan 1880-luvulla.
   - Turn based-peli, pelaaja ja viholliset liikkuvat omilla vuoroillaan
   - Mahdollinen minipeli, kun pelaaja kohtaa vihollisen
-  - Labyrintistä pääsee pois ovesta... suoraan seuraavaan labyrinttiin (Get rekt, kid!)
+  - Labyrintistä pääsee pois ovesta... suoraan seuraavaan labyrinttiin
   - Pelaajan kuollessa näytetään highscoret
 	
   - Teknologiat:
