@@ -11,6 +11,7 @@ Windows-ohjelmoinnin harjoitustyö (C#)
   - Turn based-peli, pelaaja ja viholliset liikkuvat omilla vuoroillaan
   - Mahdollinen minipeli, kun pelaaja kohtaa vihollisen
   - Labyrintistä pääsee pois ovesta... suoraan seuraavaan labyrinttiin
+    - peli on kuin loppumaton painajainen
   - Pelaajan kuollessa näytetään highscoret
 	
   - Teknologiat:
