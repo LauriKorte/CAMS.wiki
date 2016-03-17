@@ -25,3 +25,5 @@ Alhaalla on näytetty kuvin arkkitehtuuri ja alustava mockup pelistä.
   - Tarvittavia tietokantoja tai tietovarastoja:
     - Ehkä jokin XML tiedosto, jossa nimet ja tarinat ja muu data(arvotavarat jne...) 
     - Tämä kehittyy pelin edetessä, koska pelisuunnittelu elää projektin mukana.
+
+  - Työhön on arvioitu kuluvan aikaa noin 105 tuntia.
