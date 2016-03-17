@@ -8,7 +8,7 @@ Alhaalla on näytetty kuvin arkkitehtuuri ja alustava mockup pelistä.
 
 ![Suuntaa antava mockup](http://student.labranet.jamk.fi/~H8805/windowsohmelo/mockup_windows.png)
 	
-- Ohjelma: **Cougar ate my stallion!**
+- Pelin nimi: **Cougar ate my stallion!**
   - Labyrintti-peli, jossa on puuma (myös EHKÄ susia, karhuja...)
   - Labyrintistä voi löytää arvotavaraa, joista saa pisteitä
   - Löytyy myös muita esineitä, aseita, viskiä ja muuta...
