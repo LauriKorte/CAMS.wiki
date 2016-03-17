@@ -2,6 +2,10 @@ Tämä sivu pitää sisällään suunnitelman koskien harjoitustyötä Windows-o
 
 Windows-ohjelmoinnin harjoitustyö (C#)
 --------------------------------------
+
+![Arkkitehtuuri diagrammi](http://student.labranet.jamk.fi/~H8805/windowsohmelo/arch.png)
+
+![Suuntaa antava mockup](http://student.labranet.jamk.fi/~H8805/windowsohmelo/mockup_windows.png)
 	
 - Ohjelma: **Cougar ate my stallion!**
   - Labyrintti-peli, jossa on puuma (myös EHKÄ susia, karhuja...)
