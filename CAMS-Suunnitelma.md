@@ -1,0 +1,22 @@
+Tämä sivu pitää sisällään suunnitelman koskien harjoitustyötä Windows-ohjelmoinnin IIO11300 kurssille.
+
+	Windows-ohjelmoinnin harjoitustyö (C#)
+	--------------------------------------
+	
+	- Ohjelma: **Cougar ate my stallion!**
+		- Labyrintti-peli, jossa on puuma (myös EHKÄ susia, karhuja...)
+		- Labyrintistä voi löytää arvotavaraa, joista saa pisteitä
+		- Löytyy myös muita esineitä, aseita, viskiä ja muuta...
+		- Peli sijoittuu Yhdysvaltain maaperälle Texasin erämaahan 1880-luvulla.
+		- Turn based-peli, pelaaja ja viholliset liikkuvat omilla vuoroillaan
+		- Mahdollinen minipeli, kun pelaaja kohtaa vihollisen
+			- 
+		- Labyrintistä pääsee pois ovesta... suoraan seuraavaan labyrinttiin (Get rekt, kid!)
+		- Pelaajan kuollessa näytetään highscore
+	
+	- Teknologiat:
+		- C#, WPF, GDI+(mahdollisesti)
+		
+	- Tarvittavia tietokantoja tai tietovarastoja:
+		- Ehkä jokin XML tiedosto, jossa nimet ja tarinat ja muu data(arvotavarat jne...) 
+		- Tämä kehittyy pelin edetessä, koska pelisuunnittelu elää projektin mukana.
