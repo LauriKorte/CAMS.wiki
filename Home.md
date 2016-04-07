@@ -6,5 +6,5 @@ Game creators: Lauri Korte and Antti Mäkelä
 
 | What | Notes |
 |:----:|:----:|
-|[CAMS Plan](https://github.com/LauriKorte/CAMS/wiki/CAMS-Suunnitelma)| |
-|[CAMS Documentation](https://github.com/LauriKorte/CAMS/wiki/Documentation)| |
+|[Plan](https://github.com/LauriKorte/CAMS/wiki/CAMS-Suunnitelma)| |
+|[Documentation](https://github.com/LauriKorte/CAMS/wiki/Documentation)| |
