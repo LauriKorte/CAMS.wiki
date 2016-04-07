@@ -4,4 +4,6 @@ This page is about a game that we created for Windows-ohjelmointi IIO11300 cours
 
 Game creators: Lauri Korte and Antti Mäkelä
 
-[]()
+* [CAMS Plan](https://github.com/LauriKorte/CAMS/wiki/CAMS-Suunnitelma)
+
+* [CAMS Documentation](https://github.com/LauriKorte/CAMS/wiki/CAMS-Suunnitelma)
