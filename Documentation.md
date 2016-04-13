@@ -37,3 +37,14 @@ Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin 
 ![](https://github.com/LauriKorte/CAMS/blob/master/assets/settings.PNG)
 ***
 ![](https://github.com/LauriKorte/CAMS/blob/master/assets/highScores.PNG)
+***
+### 3.2 Käyttöohjeet
+Päävalikko avautuu käyttäjälle pelin käynnistyessä. Täällä pelaaja voi säätää äänenvoimakkuuksia (tulevaisuudessa vielä paremmin), katsoa pelaajien high scoreja ja aloittaa pelin.
+
+Pelin alkaessa näkyviin aukeaa kaksi ikkunaa, pelikenttä ja kontrollit. Pelaaja liikkuu painelemalla kontrolli-ikkunassa olevia nappuloita. Tämän ikkunan keskimmäisestä nappulasta (Sheriffin tähti) painamalla pelaaja voi avata inventoryn, johon on listattuna kaikki pelaajan käytössä olevat aseet ja tavarat. Kontrolli-ikkunan alaosaan tulee tietoa pelin tapahtumista, kuten kuvista nähdään.
+
+Pelaaja aloittaa pelin aseenaan ainoastaan veitsi. Liikkuessaan kentällä pelaaja kerää uusia aseita, jotka kuitenkin tarvitsevat oikeanlaisia ammuksia toimiakseen (pelin sisäiset vihjeet kertovat tästä enemmän). Pelaaja voi vaihtaa asettaan vapaasti, jos hänellä vain on ammuksia kyseiseen aseeseen.
+
+Pelaaja kerää pisteitä ampumalla vihollisia, jotka yrittävät päästellä pelaajan päiviltä. Aseilla voi ampua kohdetta niin kaukaa kuin näköetäisyyttä on; veitsi toimii ainoastaa viereisestä ruudusta.
+
+Pelaajan kuollessa avautuu high score-ikkuna, johon pelaaja antaa oman lempinimensä, jolloin pisteet lisätään listalle. Tämän jälkeen pelaaja voi aloittaa uuden pelin päävalikosta.
