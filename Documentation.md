@@ -5,5 +5,12 @@ Tämä dokumentaatio tulee pitämään sisällään kaiken tarvittavan tiedon oh
 
 # Cougar Ate My Stallion!
 
-## Yleiskuvaus ohjelmasta
-Ohjelma toteutettiin  Windows-ohjelmointi IIO11300 kurssille keväällä 2016. Työhön oli varattuna aikaa n. 100 tuntia, 
+## 1. Asennus
+### 1.1 Järjestelmävaatimukset
+Ohjelma on ohjelmoitu C#-kielellä Visual Studio ympäristössä ja enimmäkseen Windows 10:n päällä. Mitään erikoisia järjestelmävaatimuksia pelille ei ole asetettu; sen toiminta on taattu kaikilla Windows XP:n jälkeisillä koneilla.
+
+### 1.2 Huomioitavaa asennettaessa
+Asennuksessa ei ole mitään suurta huomiotavaa. Asennus tapahtuu ajamalla mukana tulevan setup.exe-tiedoston, jonka jälkeen peli aukeaa ja se on asennettuna koneelle.
+
+### 1.3 Oletushakemistojen asettaminen
+Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin poistaminen tapahtuu tarvittaessa samoin kuin minkä tahansa muun ohjelman kohdalla.
