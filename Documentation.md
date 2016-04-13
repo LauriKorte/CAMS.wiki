@@ -26,12 +26,14 @@ Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin 
 
 ## 3 Näyttökaappaukset ja käyttöohjeet
 ### 3.1 Näyttökaappaukset
-![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/mainMenu.PNG)
+![](https://github.com/LauriKorte/CAMS/blob/master/assets/mainMenu.PNG)
 ***
 ![](https://github.com/LauriKorte/CAMS/blob/master/assets/bigPicture.PNG)
 ***
-![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/inventory.PNG)
+![](https://github.com/LauriKorte/CAMS/blob/master/assets/inventory.PNG)
 ***
-![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/controls.PNG)
+![](https://github.com/LauriKorte/CAMS/blob/master/assets/controls.PNG)
 ***
-![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/settings.PNG)
+![](https://github.com/LauriKorte/CAMS/blob/master/assets/settings.PNG)
+***
+![](https://github.com/LauriKorte/CAMS/blob/master/assets/highScores.PNG)
