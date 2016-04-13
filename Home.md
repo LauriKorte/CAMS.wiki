@@ -6,9 +6,9 @@ This page is about a game that we created for Windows-ohjelmointi IIO11300 cours
 
 **All documentations can be found below**
 
-| What | Notes |
+| Documentations | Notes |
 |:----:|:----:|
 |[Plan](https://github.com/LauriKorte/CAMS/wiki/CAMS-Suunnitelma)| |
-|[Documentation](https://github.com/LauriKorte/CAMS/wiki/Documentation)| |
+|[Final documentation](https://github.com/LauriKorte/CAMS/wiki/Documentation)| |
 
 Game creators: Lauri Korte and Antti Mäkelä
