@@ -24,10 +24,12 @@ Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin 
 
 ### 2.4 Ei-toiminnallisia vaatimuksia
 
-## 3 Kuvaruutukaappaukset ja käyttöohjeet
+## 3 Näyttökaappaukset ja käyttöohjeet
+### 3.1 Näyttökaappaukset
 ![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/mainMenu.PNG)
 ***
 ![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/bigPicture.PNG)
 ***
 ![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/inventory.PNG)
 ***
+![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/controls.PNG)
