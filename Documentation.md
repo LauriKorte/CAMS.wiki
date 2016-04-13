@@ -26,4 +26,9 @@ Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin 
 
 ## 3 Kuvaruutukaappaukset ja käyttöohjeet
 Tähän on liitettynä muutamia näyttökaappauksia pelistä.
+
+**Mainmenu**
 ![Mainmenu](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/mainMenu.PNG)
+
+**The Big Picture**
+![TheBigPicture](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/bigPicture.PNG)
