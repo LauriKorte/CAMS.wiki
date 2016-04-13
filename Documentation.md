@@ -14,3 +14,14 @@ Asennuksessa ei ole mitään suurta huomiotavaa. Asennus tapahtuu ajamalla mukan
 
 ### 1.3 Oletushakemistojen asettaminen
 Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin poistaminen tapahtuu tarvittaessa samoin kuin minkä tahansa muun ohjelman kohdalla.
+
+## 2 Tietoa ohjelmasta
+### 2.1 Toteutetut toiminnalliset vaatimukset
+
+### 2.2 Toteuttamatta jääneet toiminnalliset vaatimukset
+
+### 2.3 Ylimääräisiä toiminnallisuuksia
+
+### 2.4 Ei-toiminnallisia vaatimuksia
+
+## 3 Kuvaruutukaappaukset ja käyttöohjeet
