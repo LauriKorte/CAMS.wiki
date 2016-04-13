@@ -51,3 +51,12 @@ Pelaajan kuollessa avautuu high score-ikkuna, johon pelaaja antaa oman lempinime
 
 ## 4 Tarvittavat tiedostot/tietokannat
 Peli ei sisällä erikseen haettavia tiedostoja tai tietokantoja. Pelin asennuspaketin mukana tulee Application Files-niminen tiedosto, joka sisältää kaiken tarvittavan pelin toimimiseksi. Pelin high scoret tallennetaan paikallisesti tietokoneelle.
+
+## 5 Bugit ja jatkokehitys
+
+## 6 Ajan käyttö
+
+## 7 Analyysi
+
+## 8 Tekijät
+Peli on tehty keväällä 2016 Windows-ohjelmoinnin kurssille. Pelin ovat tehneet Lauri Korte ja Antti Mäkelä.
