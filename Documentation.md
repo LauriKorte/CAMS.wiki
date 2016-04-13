@@ -48,3 +48,6 @@ Pelaaja aloittaa pelin aseenaan ainoastaan veitsi. Liikkuessaan kentällä pelaa
 Pelaaja kerää pisteitä ampumalla vihollisia, jotka yrittävät päästellä pelaajan päiviltä. Aseilla voi ampua kohdetta niin kaukaa kuin näköetäisyyttä on; veitsi toimii ainoastaa viereisestä ruudusta.
 
 Pelaajan kuollessa avautuu high score-ikkuna, johon pelaaja antaa oman lempinimensä, jolloin pisteet lisätään listalle. Tämän jälkeen pelaaja voi aloittaa uuden pelin päävalikosta.
+
+## 4 Tarvittavat tiedostot/tietokannat
+Peli ei sisällä erikseen haettavia tiedostoja tai tietokantoja. Pelin asennuspaketin mukana tulee Application Files-niminen tiedosto, joka sisältää kaiken tarvittavan pelin toimimiseksi. Pelin high scoret tallennetaan paikallisesti tietokoneelle.
