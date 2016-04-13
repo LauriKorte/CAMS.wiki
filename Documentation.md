@@ -33,3 +33,5 @@ Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin 
 ![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/inventory.PNG)
 ***
 ![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/controls.PNG)
+***
+![](http://student.labranet.jamk.fi/~H8805/windowsohmelo/CAMS-pics/settings.PNG)
