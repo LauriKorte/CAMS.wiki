@@ -77,7 +77,7 @@ Jatkokehitykseen tulee siirtymään seuraavia asioita:
 Yhteensä aikaa kului pelin kehittämiseen noin 85 tuntia. Aika jakautui enemmän tai vähemmän puoliksi pelilogiikan tekoon ja käyttöliittymän tekemiseen.
 
 ## 7 Analyysi
-
+Opimme käyttämään C#-ja WPF-teknologioita. Olemme oppineet toimimaan järkevästi Visual Studio-ympäristössä. Olemme oppineet, ettei .wav-tiedostoa kannata ladata Visual Studion Resursseihin; tämä aiheuttaa pahoja asioita Githubin päässä.
 
 ## 8 Tekijät
 Peli on tehty keväällä 2016 Windows-ohjelmoinnin kurssille. Pelin ovat tehneet Lauri Korte ja Antti Mäkelä. 
