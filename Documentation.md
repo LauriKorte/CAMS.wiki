@@ -16,13 +16,9 @@ Asennuksessa ei ole mitään suurta huomiotavaa. Asennus tapahtuu ajamalla mukan
 Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin poistaminen tapahtuu tarvittaessa samoin kuin minkä tahansa muun ohjelman kohdalla.
 
 ## 2 Tietoa ohjelmasta
-### 2.1 Toteutetut toiminnalliset vaatimukset
+Kyseessä on roguelike-peli, jossa pelaaja ohjaa pelihahmoaan ja yrittää selviytyä Texasin erämaassa verenjanoisten puumien ja kalkkarokäärmeiden hampaista kostamaan uskollisen hevosensa kuoleman. Tarkempi kuvaus pelin toiminnasta löytyy pelin ohjeistuksen puolelta (ks. 3.2).
 
-### 2.2 Toteuttamatta jääneet toiminnalliset vaatimukset
 
-### 2.3 Ylimääräisiä toiminnallisuuksia
-
-### 2.4 Ei-toiminnallisia vaatimuksia
 
 ## 3 Näyttökaappaukset ja käyttöohjeet
 ### 3.1 Näyttökaappaukset
