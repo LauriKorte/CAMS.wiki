@@ -7,7 +7,7 @@ Tämä dokumentaatio tulee pitämään sisällään kaiken tarvittavan tiedon oh
 
 ## 1. Asennus
 ### 1.1 Järjestelmävaatimukset
-Ohjelma on ohjelmoitu C#-kielellä Visual Studio ympäristössä ja enimmäkseen Windows 10:n päällä. Mitään erikoisia järjestelmävaatimuksia pelille ei ole asetettu; sen toiminta on taattu kaikilla Windows XP:n jälkeisillä koneilla.
+Ohjelma on ohjelmoitu C#-kielellä Visual Studio ympäristössä ja enimmäkseen Windows 7/10:n päällä. Mitään erikoisia järjestelmävaatimuksia pelille ei ole asetettu; sen toiminta on todennäköistä kaikilla Windows XP:n jälkeisillä koneilla.
 
 ### 1.2 Huomioitavaa asennettaessa
 Asennuksessa ei ole mitään suurta huomiotavaa. Asennus tapahtuu ajamalla mukana tulevan setup.exe-tiedoston, jonka jälkeen peli aukeaa ja se on asennettuna koneelle.
