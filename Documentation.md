@@ -72,4 +72,6 @@ Yhteensä aikaa kului pelin kehittämiseen noin 85 tuntia. Aika jakautui enemmä
 
 
 ## 8 Tekijät
-Peli on tehty keväällä 2016 Windows-ohjelmoinnin kurssille. Pelin ovat tehneet Lauri Korte ja Antti Mäkelä. **Ehdotus kokonaispisteistä: 54/60**
+Peli on tehty keväällä 2016 Windows-ohjelmoinnin kurssille. Pelin ovat tehneet Lauri Korte ja Antti Mäkelä. Ehdotus kokonaispisteistä: **54/60**
+
+Pisteiden jakautuminen / henkilö: **Pisteet on katsottu jakautuvan tasan.**
