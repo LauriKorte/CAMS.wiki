@@ -38,7 +38,7 @@ Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin 
 ***
 ![](https://github.com/LauriKorte/CAMS/blob/master/assets/highScores.PNG)
 ***
-### 3.2 Käyttöohjeet
+### 3.2 Pelin ohjeistus
 Päävalikko avautuu käyttäjälle pelin käynnistyessä. Täällä pelaaja voi säätää äänenvoimakkuuksia (tulevaisuudessa vielä paremmin), katsoa pelaajien high scoreja ja aloittaa pelin.
 
 Pelin alkaessa näkyviin aukeaa kaksi ikkunaa, pelikenttä ja kontrollit. Pelaaja liikkuu painelemalla kontrolli-ikkunassa olevia nappuloita. Tämän ikkunan keskimmäisestä nappulasta (Sheriffin tähti) painamalla pelaaja voi avata inventoryn, johon on listattuna kaikki pelaajan käytössä olevat aseet ja tavarat. Kontrolli-ikkunan alaosaan tulee tietoa pelin tapahtumista, kuten kuvista nähdään.
@@ -53,10 +53,23 @@ Pelaajan kuollessa avautuu high score-ikkuna, johon pelaaja antaa oman lempinime
 Peli ei sisällä erikseen haettavia tiedostoja tai tietokantoja. Pelin asennuspaketin mukana tulee Application Files-niminen tiedosto, joka sisältää kaiken tarvittavan pelin toimimiseksi. Pelin high scoret tallennetaan paikallisesti tietokoneelle.
 
 ## 5 Bugit ja jatkokehitys
+### 5.1 Bugit
+Pelissä ei ole havaittavissa mitään massiivista bugia, joka hajoittaisi pelin. Ainoana bugina tässä vaiheessa on pelin Settings-osuuden toiminta; asetuksia ei tallenneta vielä mihinkään. Tämä tullaan korjaamaan jatkokehityksessä. Myös äänenvoimakkuus laitetaan toimimaan jatkokehityksessä.
+
+### 5.2 Jatkokehitys
+Jatkokehitykseen tulee siirtymään seuraavia asioita:
+  * Yhden ikkunan näkymä
+    * kaikki ikkunat liitetään yhteen isoon ikkunaan
+  * Lisää sisältöä
+    * tavaroita ja kenttätyyppejä
+  * Settings-osio toimimaan oikein
+    * Äänenvoimakkuuden toiminta ja asetusten tallennus
 
 ## 6 Ajan käyttö
+Yhteensä aikaa kului pelin kehittämiseen noin 85 tuntia. Aika jakautui enemmän tai vähemmän puoliksi pelilogiikan tekoon ja käyttöliittymän tekemiseen.
 
 ## 7 Analyysi
 
+
 ## 8 Tekijät
-Peli on tehty keväällä 2016 Windows-ohjelmoinnin kurssille. Pelin ovat tehneet Lauri Korte ja Antti Mäkelä.
+Peli on tehty keväällä 2016 Windows-ohjelmoinnin kurssille. Pelin ovat tehneet Lauri Korte ja Antti Mäkelä. **Ehdotus kokonaispisteistä: 54/60**
