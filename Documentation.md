@@ -21,7 +21,7 @@ Kyseessä on roguelike-peli, jossa pelaaja ohjaa pelihahmoaan ja yrittää selvi
 ### 2.1 Pelin toiminnallisuus
 Pelin suunnitellusta toiminnasta on toteutettu suurin osa. Peli sisältää myös paljon ei-suunniteltua toiminnallisuutta, koska pelisuunnittelu elää projektin edetessä. Tästä esimerkkinä aseet, joilla voi ampua kauaksi (kantama >= 1m) sekä haulikko, jonka haulit leviävät aiheuttaen kollateraalista vahinkoa.
 
-Peli tallentaa high scoret paikallisesti .xml-tiedostoon. Myös kaikki aseet, viholliset ja pelaajan tiedot on tallennettu .xml-tiedostoihin, joita pelaaja voi muokata halutessaan.
+Peli tallentaa high scoret paikallisesti .xml-tiedostoon. Myös kaikki aseet, viholliset ja pelaajan tiedot on tallennettu .xml-tiedostoihin, joita itsehillintä puutteinen pelaaja voi muokata halutessaan.
 
 Toteutumatta jääneitä suunniteltuja ominaisuuksia on muutama, mutta nämä ominaisuudet ovat karsittu projektin aikaisen pelisuunnittelun myötä. Näihin lukeutuu mm. erillinen taistelukohtaus, kun pelaaja kohtaa vihollisen.
 
