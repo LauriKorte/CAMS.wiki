@@ -16,9 +16,16 @@ Asennuksessa ei ole mitään suurta huomiotavaa. Asennus tapahtuu ajamalla mukan
 Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin poistaminen tapahtuu tarvittaessa samoin kuin minkä tahansa muun ohjelman kohdalla.
 
 ## 2 Tietoa ohjelmasta
-Kyseessä on roguelike-peli, jossa pelaaja ohjaa pelihahmoaan ja yrittää selviytyä Texasin erämaassa verenjanoisten puumien ja kalkkarokäärmeiden hampaista kostamaan uskollisen hevosensa kuoleman. Tarkempi kuvaus pelin toiminnasta löytyy pelin ohjeistuksen puolelta (ks. 3.2).
+Kyseessä on roguelike-peli, jossa pelaaja ohjaa pelihahmoaan ja yrittää selviytyä Texasin erämaassa verenjanoisten puumien ja kalkkarokäärmeiden hampaista kostamaan uskollisen hevosensa kuoleman. Tarkempi kuvaus pelin toiminnasta löytyy pelin ohjeistuksen puolelta (**ks. 3.2**).
 
+Pelin suunnitellusta toiminnasta on toteutettu suurin osa. Peli sisältää myös paljon ei-suunniteltua toiminnallisuutta, koska pelisuunnittelu elää projektin edetessä.
 
+Toteutumatta jääneitä suunniteltuja ominaisuuksia on muutama, mutta nämä ominaisuudet ovat karsittu projektin aikaisen pelisuunnittelun myötä. Näihin lukeutuu mm. erillinen taistelukohtaus, kun pelaaja kohtaa vihollisen.
+
+### 2.1 Käytetyt teknologiat
+* Visual Studio 2015
+  * C#, WPF, .NET
+* irrKlang (äänikirjasto)
 
 ## 3 Näyttökaappaukset ja käyttöohjeet
 ### 3.1 Näyttökaappaukset
