@@ -18,14 +18,19 @@ Oletushakemistojen asettamisesta ei tarvitse huolehtia peliä asentaessa. Pelin 
 ## 2 Tietoa ohjelmasta
 Kyseessä on roguelike-peli, jossa pelaaja ohjaa pelihahmoaan ja yrittää selviytyä Texasin erämaassa verenjanoisten puumien ja kalkkarokäärmeiden hampaista kostamaan uskollisen hevosensa kuoleman. Tarkempi kuvaus pelin toiminnasta löytyy pelin ohjeistuksen puolelta (**ks. 3.2**).
 
-Pelin suunnitellusta toiminnasta on toteutettu suurin osa. Peli sisältää myös paljon ei-suunniteltua toiminnallisuutta, koska pelisuunnittelu elää projektin edetessä.
+### 2.1 Pelin toiminnallisuus
+Pelin suunnitellusta toiminnasta on toteutettu suurin osa. Peli sisältää myös paljon ei-suunniteltua toiminnallisuutta, koska pelisuunnittelu elää projektin edetessä. Tästä esimerkkinä aseet, joilla voi ampua kauaksi (kantama >= 1m) sekä haulikko, jonka haulit leviävät aiheuttaen kollateraalista vahinkoa.
+
+Peli tallentaa high scoret paikallisesti .xml-tiedostoon. Myös kaikki aseet, viholliset ja pelaajan tiedot on tallennettu .xml-tiedostoihin, joita pelaaja voi muokata halutessaan.
 
 Toteutumatta jääneitä suunniteltuja ominaisuuksia on muutama, mutta nämä ominaisuudet ovat karsittu projektin aikaisen pelisuunnittelun myötä. Näihin lukeutuu mm. erillinen taistelukohtaus, kun pelaaja kohtaa vihollisen.
 
-### 2.1 Käytetyt teknologiat
+### 2.2 Käytetyt teknologiat
 * Visual Studio 2015
   * C#, WPF, .NET
 * irrKlang (äänikirjasto)
+
+Grafiikat luotiin GIMP2-ohjelmalla. Äänet on otettu Freesound.org-sivustolta sekä Incompetech.com-sivustolta; näitä muokattiin Audacity-ohjelmalla.
 
 ## 3 Näyttökaappaukset ja käyttöohjeet
 ### 3.1 Näyttökaappaukset
