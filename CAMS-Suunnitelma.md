@@ -7,9 +7,9 @@ Tekijät: Lauri Korte, Antti Mäkelä
 
 Alhaalla on näytetty kuvin arkkitehtuuri ja alustava mockup pelistä.
 
-![Arkkitehtuuri diagrammi](http://student.labranet.jamk.fi/~H8805/windowsohmelo/arch.png)
+![Arkkitehtuuri diagrammi](https://github.com/LauriKorte/CAMS/blob/master/assets/arch.png)
 
-![Suuntaa antava mockup](http://student.labranet.jamk.fi/~H8805/windowsohmelo/mockup_windows.png)
+![Suuntaa antava mockup](https://github.com/LauriKorte/CAMS/blob/master/assets/mockup_windows.png)
 	
 - Pelin nimi: **Cougar ate my stallion!**
   - Labyrintti-peli, jossa on puuma (myös EHKÄ susia, karhuja...)
